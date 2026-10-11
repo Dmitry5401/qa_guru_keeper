@@ -8,4 +8,5 @@ public interface AccountRepository {
     List<AccountEntity> getAll();
     AccountEntity getByName(String name);
     void addAccount(AccountEntity account);
+    void updateAccount(AccountEntity account);
 }

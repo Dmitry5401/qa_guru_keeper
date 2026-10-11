@@ -40,4 +40,11 @@ public class PostgresAccountRepository implements AccountRepository {
         template.update("INSERT INTO account (name, value) VALUES (?, ?)",
             account.getName(), account.getValue());
     }
+
+    @Override
+    public void updateAccount(AccountEntity account) {
+        template.update("UPDATE account SET name =?, value = ?",
+            account.getName(),
+            account.getValue());
+    }
 }

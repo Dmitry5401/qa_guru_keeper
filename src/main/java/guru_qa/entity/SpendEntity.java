@@ -16,4 +16,5 @@ public class SpendEntity {
     private int account_id;
     private Category spendCategory;
     private int spend;
+    private String description;
 }
