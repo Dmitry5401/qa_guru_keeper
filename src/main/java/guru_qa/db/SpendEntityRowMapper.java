@@ -13,7 +13,7 @@ public class SpendEntityRowMapper implements RowMapper<SpendEntity> {
     public SpendEntity mapRow(ResultSet rs, int rowNum) throws SQLException {
         return SpendEntity.builder()
             .id(rs.getInt("id"))
-            .account_id(rs.getInt("account_id"))
+            .accountId(rs.getInt("account_id"))
             .spendCategory(Category.valueOf(rs.getString("spend_category")))
             .spend(rs.getInt("spend"))
             .description(rs.getString("description"))

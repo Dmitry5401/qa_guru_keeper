@@ -13,7 +13,7 @@ import lombok.NoArgsConstructor;
 
 public class SpendEntity {
     private int id;
-    private int account_id;
+    private int accountId;
     private Category spendCategory;
     private int spend;
     private String description;

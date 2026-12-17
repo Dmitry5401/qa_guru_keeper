@@ -40,7 +40,7 @@ public class SpendService {
                 .spend(spendValue)
                 .spendCategory(selected)
                 .description(desc)
-                .account_id(account.getId()).build();
+                .accountId(account.getId()).build();
 
             spendRepository.addSpend(spend);
 

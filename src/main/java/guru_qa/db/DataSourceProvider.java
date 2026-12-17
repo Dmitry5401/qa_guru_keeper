@@ -16,7 +16,7 @@ public enum DataSourceProvider {
             ds.setPortNumbers(new int[] {5432});
             ds.setDatabaseName("qa_guru_keeper");
             ds.setUser("postgres");
-            ds.setPassword("mysecretpassword");
+            ds.setPassword("secret");
         }
         return ds;
     }

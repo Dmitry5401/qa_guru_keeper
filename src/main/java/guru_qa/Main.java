@@ -4,7 +4,7 @@ import guru_qa.service.Application;
 
 public class Main {
 
-    public static void main(String[] args) {
+    static void main() {
         new Application().run();
     }
 }
