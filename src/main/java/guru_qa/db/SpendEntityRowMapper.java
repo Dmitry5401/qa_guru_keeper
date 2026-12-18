@@ -14,7 +14,7 @@ public class SpendEntityRowMapper implements RowMapper<SpendEntity> {
         return SpendEntity.builder()
             .id(rs.getInt("id"))
             .accountId(rs.getInt("account_id"))
-            .spendCategory(Category.valueOf(rs.getString("spend_category")))
+            .spendCategory(Category.valueOf(rs.getString("category")))
             .spend(rs.getInt("spend"))
             .description(rs.getString("description"))
             .build();

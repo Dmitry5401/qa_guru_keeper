@@ -61,7 +61,8 @@ public class SpendService {
 
         Object[][] rows = spendRepository.getAllForAccount(account)
             .stream()
-            .map(spend -> new Object[]{spend.getSpendCategory().getDescription(),
+            .map(spend -> new Object[]{
+                spend.getSpendCategory().getDescription(),
                 spend.getSpend(),
                 spend.getDescription()
             })

@@ -27,7 +27,7 @@ public class PostgresSpendRepository implements SpendRepository {
     @Override
     public void addSpend(SpendEntity spend) {
         template.update("INSERT INTO spend " +
-                "(account_id, spend_category, spend, description) VALUES (?, ?, ?, ?)",
+                "(account_id, category, spend, description) VALUES (?, ?, ?, ?)",
             spend.getAccountId(),
             spend.getSpendCategory().toString(),
             spend.getSpend(),

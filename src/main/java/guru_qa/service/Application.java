@@ -13,6 +13,5 @@ public class Application {
         spendService.doSpend(accountEntity);
         accountService.showCurrentBalance(accountEntity);
         spendService.showAllSpends(accountEntity);
-
     }
 }
